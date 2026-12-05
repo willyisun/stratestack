@@ -1,0 +1,2964 @@
+{
+ "schema_version": "3.0",
+ "meta": {
+  "title": "全球数据库管理系统（DBMS）市场",
+  "market_definition": "全球数据库管理系统（DBMS）厂商收入：云托管数据库服务与客户自管的数据库软件许可、订阅和支持，口径对齐 Gartner DBMS。",
+  "business_description": "示例模型：没有被测公司，展示成熟型市场的完整写法。",
+  "mode": "established",
+  "lang": "zh",
+  "depth": "full",
+  "as_of": "2026-12-05",
+  "base_year": 2025,
+  "history_years": [
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "forecast_years": [
+   2026,
+   2027,
+   2028
+  ],
+  "run_rate_year": null,
+  "currency": "USD",
+  "money_unit": "百万美元",
+  "money_scale": 1000000.0,
+  "user_unit": "百万",
+  "user_scale": 1000000.0,
+  "revenue_concept": "厂商收入",
+  "demand_type": "hybrid",
+  "includes": [
+   "关系型与非关系型 DBMS",
+   "云托管数据库服务（dbPaaS）",
+   "自管 DBMS 许可、订阅与支持",
+   "湖仓产品中被 Gartner 计为 DBMS 的部分"
+  ],
+  "excludes": [
+   "数据集成、BI 与分析应用",
+   "通用云计算和存储",
+   "数据库相关咨询与实施服务"
+  ],
+  "reconcile_warn": 0.3,
+  "reconcile_block": 1.0
+ },
+ "dimensions": {
+  "regions": [
+   {
+    "id": "NAM",
+    "name": "北美",
+    "countries": [
+     "BMU",
+     "CAN",
+     "USA"
+    ]
+   },
+   {
+    "id": "CHN",
+    "name": "中国大陆",
+    "countries": [
+     "CHN"
+    ]
+   },
+   {
+    "id": "EUR",
+    "name": "欧洲",
+    "countries": [
+     "ALB",
+     "AND",
+     "ARM",
+     "AUT",
+     "AZE",
+     "BEL",
+     "BGR",
+     "BIH",
+     "BLR",
+     "CHE",
+     "CHI",
+     "CYP",
+     "CZE",
+     "DEU",
+     "DNK",
+     "ESP",
+     "EST",
+     "FIN",
+     "FRA",
+     "FRO",
+     "GBR",
+     "GEO",
+     "GIB",
+     "GRC",
+     "GRL",
+     "HRV",
+     "HUN",
+     "IMN",
+     "IRL",
+     "ISL",
+     "ITA",
+     "LIE",
+     "LTU",
+     "LUX",
+     "LVA",
+     "MCO",
+     "MDA",
+     "MKD",
+     "MLT",
+     "MNE",
+     "NLD",
+     "NOR",
+     "POL",
+     "PRT",
+     "ROU",
+     "RUS",
+     "SMR",
+     "SRB",
+     "SVK",
+     "SVN",
+     "SWE",
+     "TUR",
+     "UKR",
+     "XKX"
+    ]
+   },
+   {
+    "id": "ROW",
+    "name": "其他地区",
+    "countries": [
+     "ABW",
+     "AFG",
+     "AGO",
+     "ARE",
+     "ARG",
+     "ASM",
+     "ATG",
+     "AUS",
+     "BDI",
+     "BEN",
+     "BFA",
+     "BGD",
+     "BHR",
+     "BHS",
+     "BLZ",
+     "BOL",
+     "BRA",
+     "BRB",
+     "BRN",
+     "BTN",
+     "BWA",
+     "CAF",
+     "CHL",
+     "CIV",
+     "CMR",
+     "COD",
+     "COG",
+     "COL",
+     "COM",
+     "CPV",
+     "CRI",
+     "CUB",
+     "CUW",
+     "CYM",
+     "DJI",
+     "DMA",
+     "DOM",
+     "DZA",
+     "ECU",
+     "EGY",
+     "ERI",
+     "ETH",
+     "FJI",
+     "FSM",
+     "GAB",
+     "GHA",
+     "GIN",
+     "GMB",
+     "GNB",
+     "GNQ",
+     "GRD",
+     "GTM",
+     "GUM",
+     "GUY",
+     "HKG",
+     "HND",
+     "HTI",
+     "IDN",
+     "IND",
+     "IRN",
+     "IRQ",
+     "ISR",
+     "JAM",
+     "JOR",
+     "JPN",
+     "KAZ",
+     "KEN",
+     "KGZ",
+     "KHM",
+     "KIR",
+     "KNA",
+     "KOR",
+     "KWT",
+     "LAO",
+     "LBN",
+     "LBR",
+     "LBY",
+     "LCA",
+     "LKA",
+     "LSO",
+     "MAC",
+     "MAF",
+     "MAR",
+     "MDG",
+     "MDV",
+     "MEX",
+     "MHL",
+     "MLI",
+     "MMR",
+     "MNG",
+     "MNP",
+     "MOZ",
+     "MRT",
+     "MUS",
+     "MWI",
+     "MYS",
+     "NAM",
+     "NCL",
+     "NER",
+     "NGA",
+     "NIC",
+     "NPL",
+     "NRU",
+     "NZL",
+     "OMN",
+     "PAK",
+     "PAN",
+     "PER",
+     "PHL",
+     "PLW",
+     "PNG",
+     "PRI",
+     "PRK",
+     "PRY",
+     "PSE",
+     "PYF",
+     "QAT",
+     "RWA",
+     "SAU",
+     "SDN",
+     "SEN",
+     "SGP",
+     "SLB",
+     "SLE",
+     "SLV",
+     "SOM",
+     "SSD",
+     "STP",
+     "SUR",
+     "SWZ",
+     "SXM",
+     "SYC",
+     "SYR",
+     "TCA",
+     "TCD",
+     "TGO",
+     "THA",
+     "TJK",
+     "TKM",
+     "TLS",
+     "TON",
+     "TTO",
+     "TUN",
+     "TUV",
+     "TWN",
+     "TZA",
+     "UGA",
+     "URY",
+     "UZB",
+     "VCT",
+     "VEN",
+     "VGB",
+     "VIR",
+     "VNM",
+     "VUT",
+     "WSM",
+     "YEM",
+     "ZAF",
+     "ZMB",
+     "ZWE"
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "id": "CLOUD",
+    "name": "云托管",
+    "definition": "厂商托管、按用量或订阅计费的数据库服务"
+   },
+   {
+    "id": "ONPREM",
+    "name": "自管",
+    "definition": "客户在自有机房或自管云主机上运行的数据库软件，含许可、订阅与支持"
+   }
+  ],
+  "segments": [
+   {
+    "id": "LARGE",
+    "name": "大型组织",
+    "kind": "firms",
+    "definition": "员工 1,000 人以上的企业与公共机构"
+   },
+   {
+    "id": "SMB",
+    "name": "中小组织",
+    "kind": "firms",
+    "definition": "员工少于 1,000 人"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "S_SEC_SNOW_2023",
+   "metric": "Snowflake Inc. total revenue, fiscal year ending 2024-01-31 (assigned to 2023)",
+   "value": 2806.489,
+   "unit": "百万美元",
+   "period": "2023-02-01 to 2024-01-31 (CY2023)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "Snowflake Inc.",
+   "title": "Form 10-K filed 2026-03-20, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2023-02-01 to 2024-01-31 is not the calendar year; 11 of 12 months fall in 2023 (SEC frame CY2023). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_SEC_SNOW_2024",
+   "metric": "Snowflake Inc. total revenue, fiscal year ending 2025-01-31 (assigned to 2024)",
+   "value": 3626.396,
+   "unit": "百万美元",
+   "period": "2024-02-01 to 2025-01-31 (CY2024)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "Snowflake Inc.",
+   "title": "Form 10-K filed 2026-03-20, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2024-02-01 to 2025-01-31 is not the calendar year; 11 of 12 months fall in 2024 (SEC frame CY2024). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_SEC_SNOW_2025",
+   "metric": "Snowflake Inc. total revenue, fiscal year ending 2026-01-31 (assigned to 2025)",
+   "value": 4683.946,
+   "unit": "百万美元",
+   "period": "2025-02-01 to 2026-01-31 (CY2025)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "Snowflake Inc.",
+   "title": "Form 10-K filed 2026-03-20, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/0001640147-26-000008-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2025-02-01 to 2026-01-31 is not the calendar year; 11 of 12 months fall in 2025 (SEC frame CY2025). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_SEC_MDB_2023",
+   "metric": "MongoDB, Inc. total revenue, fiscal year ending 2024-01-31 (assigned to 2023)",
+   "value": 1683.011,
+   "unit": "百万美元",
+   "period": "2023-02-01 to 2024-01-31 (CY2023)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K filed 2026-03-11, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/0001628280-26-016799-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2023-02-01 to 2024-01-31 is not the calendar year; 11 of 12 months fall in 2023 (SEC frame CY2023). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_SEC_MDB_2024",
+   "metric": "MongoDB, Inc. total revenue, fiscal year ending 2025-01-31 (assigned to 2024)",
+   "value": 2006.443,
+   "unit": "百万美元",
+   "period": "2024-02-01 to 2025-01-31 (CY2024)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K filed 2026-03-11, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/0001628280-26-016799-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2024-02-01 to 2025-01-31 is not the calendar year; 11 of 12 months fall in 2024 (SEC frame CY2024). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_SEC_MDB_2025",
+   "metric": "MongoDB, Inc. total revenue, fiscal year ending 2026-01-31 (assigned to 2025)",
+   "value": 2463.797,
+   "unit": "百万美元",
+   "period": "2025-02-01 to 2026-01-31 (CY2025)",
+   "geography": "Global",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K filed 2026-03-11, XBRL us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/0001628280-26-016799-index.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "Company-level revenue (latest filed value, may include restatement); apply a segment or market-share assumption before using it as market revenue. Fiscal year 2025-02-01 to 2026-01-31 is not the calendar year; 11 of 12 months fall in 2025 (SEC frame CY2025). Say so when comparing with calendar-year data."
+  },
+  {
+   "id": "S_G22_TOT",
+   "metric": "全球 DBMS 市场收入",
+   "value": 91000,
+   "unit": "百万美元（原文 910 亿美元）",
+   "period": "2022",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "Timecho（C. Mohan 演讲实录，转引 Gartner）",
+   "title": "2023 IoTDB Summit：物联网时代的数据库挑战",
+   "url": "https://www.timecho.com/archives/2023-iotdb-summit-mohan-wu-lian-wang-shi-dai-de-shu-ju-ku-tiao-zhan-ji-shu-yu-fang-xiang",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 口径，经演讲转引"
+  },
+  {
+   "id": "S_G22_CLD",
+   "metric": "云 DBMS 收入占比",
+   "value": 0.552,
+   "unit": "比例（原文 55.2%）",
+   "period": "2022",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "Timecho（C. Mohan 演讲实录，转引 Gartner）",
+   "title": "2023 IoTDB Summit：物联网时代的数据库挑战",
+   "url": "https://www.timecho.com/archives/2023-iotdb-summit-mohan-wu-lian-wang-shi-dai-de-shu-ju-ku-tiao-zhan-ji-shu-yu-fang-xiang",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G23_TOT",
+   "metric": "全球 DBMS 市场收入",
+   "value": 103200,
+   "unit": "百万美元（原文 $103.2B）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 口径；财经杂志转引为 1,023 亿美元，差异来自版本修订"
+  },
+  {
+   "id": "S_G23_CLD",
+   "metric": "云 DBMS 收入占比",
+   "value": 0.61,
+   "unit": "比例（原文 61%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G24_TOT",
+   "metric": "全球 DBMS 市场收入",
+   "value": 119700,
+   "unit": "百万美元（原文 $119.7B）",
+   "period": "2024",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Market Share: Database Management Systems, Worldwide, 2024（摘要页）",
+   "url": "https://www.gartner.com/en/documents/6494271",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G24_CLD",
+   "metric": "云 DBMS 支出占比",
+   "value": 0.64,
+   "unit": "比例（原文 64%）",
+   "period": "2024",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Market Share: Database Management Systems, Worldwide, 2024（摘要页）",
+   "url": "https://www.gartner.com/en/documents/6494271",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G25_TOT",
+   "metric": "全球 DBMS 市场收入",
+   "value": 140200,
+   "unit": "百万美元（原文 $140.2B）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Magic Quadrant for Cloud Operational DBMS（2026-11-12）",
+   "url": "https://www.gartner.com/doc/reprints?id=00ThR00000W0RH8UAN&ct=261117&st=sb",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G25_CLD",
+   "metric": "云部署支出占比",
+   "value": 0.67,
+   "unit": "比例（原文 67%）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Magic Quadrant for Cloud Operational DBMS（2026-11-12）",
+   "url": "https://www.gartner.com/doc/reprints?id=00ThR00000W0RH8UAN&ct=261117&st=sb",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_G25_GR",
+   "metric": "全球 DBMS 市场同比增速",
+   "value": 0.179,
+   "unit": "比例（原文 17.9%）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Magic Quadrant for Cloud Operational DBMS（2026-11-12）",
+   "url": "https://www.gartner.com/doc/reprints?id=00ThR00000W0RH8UAN&ct=261117&st=sb",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SW22",
+   "metric": "全球软件支出",
+   "value": 811314,
+   "unit": "百万美元",
+   "period": "2022",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Worldwide IT Spending Forecast（2023-10）",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2023-10-18-gartner-forecasts-worldwide-it-spending-to-grow-8-percent-in-2024",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SW23",
+   "metric": "全球软件支出",
+   "value": 974089,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Worldwide IT Spending Forecast（2024-07）",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2024-07-16-gartner-forecasts-worldwide-it-spending-to-grow-7-point-5-percent-in-2024",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": "2024-07 版；早期版本为 916,240，后续修订"
+  },
+  {
+   "id": "S_SW24",
+   "metric": "全球软件支出",
+   "value": 1114604,
+   "unit": "百万美元",
+   "period": "2024",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Worldwide IT Spending Forecast（2025-07）",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2025-07-15-gartner-forecasts-worldwide-it-spending-to-grow-7-point-9-percent-in-2025",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SW25",
+   "metric": "全球软件支出",
+   "value": 1271000,
+   "unit": "百万美元",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Worldwide IT Spending Forecast（2026-07）",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SW26F",
+   "metric": "全球软件支出预测",
+   "value": 1468000,
+   "unit": "百万美元",
+   "period": "2026（预测）",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Gartner",
+   "title": "Worldwide IT Spending Forecast（2026-07）",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "预测值，只作情景锚点"
+  },
+  {
+   "id": "S_AWS23",
+   "metric": "Amazon Web Services DBMS 收入",
+   "value": 27188,
+   "unit": "百万美元（原文 271.88 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_AWS_G23",
+   "metric": "Amazon Web Services DBMS 收入同比",
+   "value": 0.133,
+   "unit": "比例（原文 13.3%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MS23",
+   "metric": "Microsoft DBMS 收入",
+   "value": 24958,
+   "unit": "百万美元（原文 249.58 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_MS_G23",
+   "metric": "Microsoft DBMS 收入同比",
+   "value": 0.136,
+   "unit": "比例（原文 13.6%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_ORA23",
+   "metric": "Oracle DBMS 收入",
+   "value": 17639,
+   "unit": "百万美元（原文 176.39 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_ORA_G23",
+   "metric": "Oracle DBMS 收入同比",
+   "value": 0.045,
+   "unit": "比例（原文 4.5%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_GOO23",
+   "metric": "Google DBMS 收入",
+   "value": 10070,
+   "unit": "百万美元（原文 100.7 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_IBM23",
+   "metric": "IBM DBMS 收入",
+   "value": 4220,
+   "unit": "百万美元（原文 42.2 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_IBM_G23",
+   "metric": "IBM DBMS 收入同比",
+   "value": 0.003,
+   "unit": "比例（原文 0.3%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SAP23",
+   "metric": "SAP DBMS 收入",
+   "value": 3840,
+   "unit": "百万美元（原文 38.4 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_SAP_G23",
+   "metric": "SAP DBMS 收入同比",
+   "value": 0.053,
+   "unit": "比例（原文 5.3%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_SNOW23",
+   "metric": "Snowflake DBMS 收入",
+   "value": 2232,
+   "unit": "百万美元（原文 22.32 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_SNOW_G23",
+   "metric": "Snowflake DBMS 收入同比",
+   "value": 0.526,
+   "unit": "比例（原文 52.6%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_ALI23",
+   "metric": "阿里云 DBMS 收入",
+   "value": 2058,
+   "unit": "百万美元（原文 20.58 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_ALI_G23",
+   "metric": "阿里云 DBMS 收入同比",
+   "value": 0.185,
+   "unit": "比例（原文 18.5%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MDB23",
+   "metric": "MongoDB DBMS 收入",
+   "value": 1585,
+   "unit": "百万美元（原文 15.85 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_MDB_G23",
+   "metric": "MongoDB DBMS 收入同比",
+   "value": 0.324,
+   "unit": "比例（原文 32.4%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "2023 DBMS Revenues Show Shifts（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/05/31/dbms-market-2023-more-momentum-shifts/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_HW23",
+   "metric": "华为 DBMS 收入",
+   "value": 1440,
+   "unit": "百万美元（原文 14.4 亿美元）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "Gartner 数据经媒体转引"
+  },
+  {
+   "id": "S_GOO_CG23",
+   "metric": "Google 云数据库收入同比",
+   "value": 0.322,
+   "unit": "比例（原文 32.2%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "财经杂志",
+   "title": "阿里华为跻身全球十大数据库厂商（转引 Gartner 2023 年数据）",
+   "url": "https://www.mycaijing.com/article/detail/541882?source_id=40",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "云数据库增速，不是 Google 全部 DBMS 增速"
+  },
+  {
+   "id": "S_AWS25",
+   "metric": "Amazon Web Services DBMS 收入",
+   "value": 37600,
+   "unit": "百万美元（原文 $37.6B）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MS25",
+   "metric": "Microsoft DBMS 收入",
+   "value": 33300,
+   "unit": "百万美元（原文 $33.3B）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_ORA25",
+   "metric": "Oracle DBMS 收入",
+   "value": 20700,
+   "unit": "百万美元（原文 $20.7B）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "原文：在几年相对平稳后回到两位数增长"
+  },
+  {
+   "id": "S_GOO25",
+   "metric": "Google DBMS 收入",
+   "value": 15200,
+   "unit": "百万美元（原文 $15.2B）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_DBX25",
+   "metric": "Databricks DBMS 收入",
+   "value": 1600,
+   "unit": "百万美元（原文 '$1.6'，未写单位，按十亿美元理解）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "同帖份额 1.0% → 1.2% 可印证量级"
+  },
+  {
+   "id": "S_DBX_G25",
+   "metric": "Databricks DBMS 收入同比",
+   "value": 0.361,
+   "unit": "比例（原文 36.1%）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_IBM_D25",
+   "metric": "IBM DBMS 收入增加额（含并入的 DataStax）",
+   "value": 397,
+   "unit": "百万美元（原文 $397M）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_DSX25",
+   "metric": "DataStax DBMS 收入（2025 年起计入 IBM）",
+   "value": 254,
+   "unit": "百万美元（原文 $254M）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Merv Adrian (LinkedIn)",
+   "title": "Gartner 2025 DBMS revenue numbers（帖文转引）",
+   "url": "https://www.linkedin.com/posts/mervadrian_intersystems-recently-held-an-excellent-analyst-activity-7494115935591645184-fnaK",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_DBX23",
+   "metric": "Databricks DBMS 收入",
+   "value": 767,
+   "unit": "百万美元（原文 $767M）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_DBX_G23",
+   "metric": "Databricks DBMS 收入同比",
+   "value": 0.418,
+   "unit": "比例（原文 41.8%）",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_TEN",
+   "metric": "腾讯 DBMS 收入",
+   "value": 1100,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_TDC",
+   "metric": "Teradata DBMS 收入",
+   "value": 1100,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_CLD",
+   "metric": "Cloudera DBMS 收入",
+   "value": 907,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_ISC",
+   "metric": "InterSystems DBMS 收入",
+   "value": 764,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_PRG",
+   "metric": "Progress DBMS 收入",
+   "value": 300,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_DSX",
+   "metric": "DataStax DBMS 收入",
+   "value": 228,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_RDS",
+   "metric": "Redis DBMS 收入",
+   "value": 223,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_FUJ",
+   "metric": "Fujitsu DBMS 收入",
+   "value": 214,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_CBS",
+   "metric": "Couchbase DBMS 收入",
+   "value": 168,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_N4J",
+   "metric": "Neo4j DBMS 收入",
+   "value": 156,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_HPE",
+   "metric": "HPE DBMS 收入",
+   "value": 141,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_EDB",
+   "metric": "EnterpriseDB DBMS 收入",
+   "value": 132,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_RKT",
+   "metric": "Rocket Software DBMS 收入",
+   "value": 131,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_CRL",
+   "metric": "CockroachDB DBMS 收入",
+   "value": 110,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_SGS",
+   "metric": "SingleStore DBMS 收入",
+   "value": 101,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_HIT",
+   "metric": "Hitachi DBMS 收入",
+   "value": 93,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_VMW",
+   "metric": "VMware DBMS 收入",
+   "value": 87,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_TGR",
+   "metric": "TigerGraph DBMS 收入",
+   "value": 61,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_INF",
+   "metric": "InfluxData DBMS 收入",
+   "value": 56,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_AER",
+   "metric": "Aerospike DBMS 收入",
+   "value": 52,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_MRA",
+   "metric": "MariaDB DBMS 收入",
+   "value": 48,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_OTX",
+   "metric": "OpenText DBMS 收入",
+   "value": 42,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_PCP",
+   "metric": "PingCAP DBMS 收入",
+   "value": 35,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_BRC",
+   "metric": "Broadcom DBMS 收入",
+   "value": 29,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_CLH",
+   "metric": "ClickHouse DBMS 收入",
+   "value": 23,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_T_OTH",
+   "metric": "Other Vendors（其余厂商合计） DBMS 收入",
+   "value": 846,
+   "unit": "百万美元",
+   "period": "2023",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "IT Market Strategy (Merv Adrian)",
+   "title": "DBMS Revenues 2023 – Beyond the Top Ten（转引 Gartner）",
+   "url": "https://itmarketstrategy.com/2024/06/05/dbms-revenues-2023-beyond-the-top-ten/",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_CAICT_GL",
+   "metric": "全球数据库市场规模",
+   "value": 131600,
+   "unit": "百万美元（原文 1316 亿美元）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "media",
+   "publisher": "经济参考报（转引中国信通院《数据库发展研究报告（2026年）》）",
+   "title": "中国信通院：数据库市场规模",
+   "url": "http://www.jjckb.cn/20260710/72df274118e94364a7e3cae0878a0f0f/c.html",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": "信通院口径，与 Gartner 不完全一致"
+  },
+  {
+   "id": "S_CAICT_CN",
+   "metric": "中国数据库市场规模",
+   "value": 9490,
+   "unit": "百万美元（原文 94.9 亿美元）",
+   "period": "2025",
+   "geography": "中国大陆",
+   "source_type": "media",
+   "publisher": "经济参考报（转引中国信通院《数据库发展研究报告（2026年）》）",
+   "title": "中国信通院：数据库市场规模",
+   "url": "http://www.jjckb.cn/20260710/72df274118e94364a7e3cae0878a0f0f/c.html",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Medium",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_FBI_TOT",
+   "metric": "全球 DBMS 市场规模",
+   "value": 132090,
+   "unit": "百万美元（原文 USD 132.09 billion）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Fortune Business Insights",
+   "title": "Database Management System Market Size, Share and Trend",
+   "url": "https://www.fortunebusinessinsights.com/database-management-system-market-111475",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Low",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_FBI_NAM",
+   "metric": "北美收入份额",
+   "value": 0.38,
+   "unit": "比例（原文 38%）",
+   "period": "2025",
+   "geography": "北美",
+   "source_type": "research",
+   "publisher": "Fortune Business Insights",
+   "title": "Database Management System Market Size, Share and Trend",
+   "url": "https://www.fortunebusinessinsights.com/database-management-system-market-111475",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Low",
+   "fact_type": "reported",
+   "notes": "同页另有约 40% 的说法，弱证据"
+  },
+  {
+   "id": "S_FBI_EUR",
+   "metric": "欧洲收入份额",
+   "value": 0.26,
+   "unit": "比例（原文 26%）",
+   "period": "未写年份",
+   "geography": "欧洲",
+   "source_type": "research",
+   "publisher": "Fortune Business Insights",
+   "title": "Database Management System Market Size, Share and Trend",
+   "url": "https://www.fortunebusinessinsights.com/database-management-system-market-111475",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Low",
+   "fact_type": "reported",
+   "notes": "同页另有约 25% 的说法，弱证据"
+  },
+  {
+   "id": "S_DI_LARGE",
+   "metric": "大型企业收入份额",
+   "value": 0.684,
+   "unit": "比例（原文约 68.4%）",
+   "period": "2025",
+   "geography": "全球",
+   "source_type": "research",
+   "publisher": "Dataintelo",
+   "title": "Database Management Systems (DBMS) Market",
+   "url": "https://dataintelo.com/report/data-base-management-systems-market",
+   "retrieved_at": "2026-12-05",
+   "confidence": "Low",
+   "fact_type": "reported",
+   "notes": "该机构全球口径 984 亿美元，与 Gartner 不同，只作客群结构参照"
+  },
+  {
+   "id": "S_MDB_ATL23",
+   "metric": "MongoDB Atlas 收入",
+   "value": 1105.351,
+   "unit": "百万美元（原文千美元 1,105,351）",
+   "period": "FY2024（2023-02-01 至 2024-01-31）",
+   "geography": "全球",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K FY2026, Revenue - Schedule of Disaggregation of Revenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/R67.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MDB_ATL24",
+   "metric": "MongoDB Atlas 收入",
+   "value": 1405.184,
+   "unit": "百万美元",
+   "period": "FY2025（2024-02-01 至 2025-01-31）",
+   "geography": "全球",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K FY2026, Revenue - Schedule of Disaggregation of Revenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/R67.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MDB_ATL25",
+   "metric": "MongoDB Atlas 收入",
+   "value": 1807.866,
+   "unit": "百万美元",
+   "period": "FY2026（2025-02-01 至 2026-01-31）",
+   "geography": "全球",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K FY2026, Revenue - Schedule of Disaggregation of Revenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/R67.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MDB_AM25",
+   "metric": "MongoDB 美洲收入",
+   "value": 1497.477,
+   "unit": "百万美元",
+   "period": "FY2026",
+   "geography": "美洲",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K FY2026, Revenue - Schedule of Disaggregation of Revenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/R67.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  },
+  {
+   "id": "S_MDB_EMEA25",
+   "metric": "MongoDB 欧洲、中东和非洲收入",
+   "value": 680.84,
+   "unit": "百万美元",
+   "period": "FY2026",
+   "geography": "EMEA",
+   "source_type": "filing",
+   "publisher": "MongoDB, Inc.",
+   "title": "Form 10-K FY2026, Revenue - Schedule of Disaggregation of Revenue",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/R67.htm",
+   "retrieved_at": "2026-12-05",
+   "confidence": "High",
+   "fact_type": "reported",
+   "notes": ""
+  }
+ ],
+ "assumptions": [
+  {
+   "id": "A_ora_g25",
+   "name": "Oracle 2025 DBMS 收入增速",
+   "value": 0.12,
+   "low": 0.1,
+   "high": 0.15,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说 Oracle 在几年相对平稳后回到两位数增长；取 12%，区间 10%–15%",
+   "source_ids": [
+    "S_ORA25"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_ibm_g24",
+   "name": "IBM 2024 DBMS 收入增速",
+   "value": 0.01,
+   "low": -0.03,
+   "high": 0.04,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "2023 年仅增 0.3%，2025 年仍在失份额；2024 年按接近持平估计",
+   "source_ids": [
+    "S_IBM_G23"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_sap_g24",
+   "name": "SAP 2024 DBMS 收入增速",
+   "value": 0.05,
+   "low": 0.02,
+   "high": 0.08,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "延续 2023 年 5.3% 的增速",
+   "source_ids": [
+    "S_SAP_G23"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_sap_g25",
+   "name": "SAP 2025 DBMS 收入增速",
+   "value": 0.06,
+   "low": 0.0,
+   "high": 0.12,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说 SAP 2025 年失份额，增速低于全市场 17.9%",
+   "source_ids": [
+    "S_G25_GR"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_snow_g25",
+   "name": "Snowflake 2025 DBMS 收入增速",
+   "value": 0.15,
+   "low": 0.08,
+   "high": 0.179,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "Gartner 口径下 Snowflake 2025 年失份额，增速低于全市场 17.9%；公司总收入同期增 29%，说明 Gartner 只计其中的 DBMS 部分",
+   "source_ids": [
+    "S_G25_GR",
+    "S_SEC_SNOW_2025",
+    "S_SEC_SNOW_2024"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_mdb_g25",
+   "name": "MongoDB 2025 DBMS 收入增速",
+   "value": 0.179,
+   "low": 0.15,
+   "high": 0.21,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说 MongoDB 2025 年份额持平，增速约等于全市场 17.9%",
+   "source_ids": [
+    "S_G25_GR"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_ali_g24",
+   "name": "阿里云 2024 DBMS 收入增速",
+   "value": 0.08,
+   "low": 0.03,
+   "high": 0.13,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说阿里 2025 年份额回升但仍低于 2023 年，推断 2024 年失份额、增速低于全市场 13.4%",
+   "source_ids": [
+    "S_G24_TOT",
+    "S_G23_TOT"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_ali_g25",
+   "name": "阿里云 2025 DBMS 收入增速",
+   "value": 0.22,
+   "low": 0.18,
+   "high": 0.3,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "2025 年前十中唯一份额上升者，增速高于全市场 17.9%，且份额仍低于 2023 年的 2.0%",
+   "source_ids": [
+    "S_G25_GR"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_tail_g23",
+   "name": "长尾 2023 DBMS 收入增速",
+   "value": 0.11,
+   "low": 0.08,
+   "high": 0.133,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说其余厂商增速略低于市场（13.3%）",
+   "source_ids": [
+    "S_T_OTH"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_tail_g24",
+   "name": "长尾 2024 DBMS 收入增速",
+   "value": 0.1,
+   "low": 0.06,
+   "high": 0.134,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "略低于全市场 13.4%",
+   "source_ids": [
+    "S_G24_TOT"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_tail_g25",
+   "name": "长尾 2025 DBMS 收入增速（不含转出的 DataStax）",
+   "value": 0.12,
+   "low": 0.06,
+   "high": 0.179,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "原文说腾讯、华为、Teradata、Cloudera、InterSystems 2025 年都失份额，长尾增速低于全市场 17.9%",
+   "source_ids": [
+    "S_G25_GR"
+   ],
+   "group": "玩家收入"
+  },
+  {
+   "id": "A_ms_cl22",
+   "name": "Microsoft DBMS 收入中云托管占比（2022）",
+   "value": 0.45,
+   "low": 0.35,
+   "high": 0.55,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "SQL Server 许可与 Azure 数据服务并存，公司未披露拆分；取全市场 55.2% 以下",
+   "source_ids": [
+    "S_G22_CLD"
+   ],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_ms_cl25",
+   "name": "Microsoft DBMS 收入中云托管占比（2025）",
+   "value": 0.6,
+   "low": 0.5,
+   "high": 0.7,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "Azure 数据服务增长快于许可；取低于全市场 67%",
+   "source_ids": [
+    "S_G25_CLD"
+   ],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_ora_cl22",
+   "name": "Oracle DBMS 收入中云托管占比（2022）",
+   "value": 0.15,
+   "low": 0.08,
+   "high": 0.25,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "Oracle 收入以本地许可和支持为主，公司未披露数据库云收入",
+   "source_ids": [],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_ora_cl25",
+   "name": "Oracle DBMS 收入中云托管占比（2025）",
+   "value": 0.25,
+   "low": 0.15,
+   "high": 0.35,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "OCI 与多云数据库服务增长；仍以许可和支持为主",
+   "source_ids": [],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_ibm_cl",
+   "name": "IBM DBMS 收入中云托管占比",
+   "value": 0.2,
+   "low": 0.1,
+   "high": 0.3,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "Db2 等以本地部署为主",
+   "source_ids": [],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_sap_cl",
+   "name": "SAP DBMS 收入中云托管占比",
+   "value": 0.4,
+   "low": 0.3,
+   "high": 0.55,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "HANA Cloud 与本地 HANA 并存",
+   "source_ids": [],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_ali_cl",
+   "name": "阿里云 DBMS 收入中云托管占比",
+   "value": 0.9,
+   "low": 0.8,
+   "high": 0.97,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "以公有云 RDS、PolarDB 为主，少量专有云",
+   "source_ids": [],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_tail_cl",
+   "name": "长尾 DBMS 收入中云托管占比",
+   "value": 0.35,
+   "low": 0.2,
+   "high": 0.5,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "长尾以许可型厂商为主（Teradata、InterSystems、Fujitsu 等），也有云原生厂商",
+   "source_ids": [
+    "S_T_TDC",
+    "S_T_ISC"
+   ],
+   "group": "品类分摊"
+  },
+  {
+   "id": "A_gl_nam",
+   "name": "国际厂商收入中北美占比",
+   "value": 0.45,
+   "low": 0.4,
+   "high": 0.52,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "全市场北美份额 38%；中国大陆主要由本土厂商供给，国际厂商的北美占比因此高于全市场",
+   "source_ids": [
+    "S_FBI_NAM",
+    "S_CAICT_CN"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_gl_eur",
+   "name": "国际厂商收入中欧洲占比",
+   "value": 0.27,
+   "low": 0.22,
+   "high": 0.3,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "全市场欧洲份额 26%，同理略高",
+   "source_ids": [
+    "S_FBI_EUR"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_gl_chn",
+   "name": "国际厂商收入中中国大陆占比",
+   "value": 0.02,
+   "low": 0.01,
+   "high": 0.04,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "中国大陆数据库市场 94.9 亿美元，以本土厂商为主",
+   "source_ids": [
+    "S_CAICT_CN"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_mdb_am_nam",
+   "name": "MongoDB 美洲收入中北美占比",
+   "value": 0.88,
+   "low": 0.8,
+   "high": 0.95,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "10-K 只披露美洲合计；拉美占小部分",
+   "source_ids": [
+    "S_MDB_AM25"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_mdb_emea_eur",
+   "name": "MongoDB EMEA 收入中欧洲占比",
+   "value": 0.85,
+   "low": 0.75,
+   "high": 0.92,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "10-K 只披露 EMEA 合计；中东和非洲占小部分",
+   "source_ids": [
+    "S_MDB_EMEA25"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_ali_chn",
+   "name": "阿里云 DBMS 收入中中国大陆占比",
+   "value": 0.8,
+   "low": 0.7,
+   "high": 0.9,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "阿里云收入以中国大陆为主，国际业务占小部分",
+   "source_ids": [],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_tail_chn",
+   "name": "长尾 DBMS 收入中中国大陆占比",
+   "value": 0.3,
+   "low": 0.2,
+   "high": 0.4,
+   "unit": "%",
+   "kind": "derived",
+   "rationale": "华为、腾讯、PingCAP 合计约占 2023 年长尾的 30%",
+   "source_ids": [
+    "S_HW23",
+    "S_T_TEN",
+    "S_T_PCP"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_tail_nam",
+   "name": "长尾 DBMS 收入中北美占比",
+   "value": 0.35,
+   "low": 0.25,
+   "high": 0.45,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "长尾中美国厂商多（Teradata、Cloudera、InterSystems 等）",
+   "source_ids": [
+    "S_T_TDC",
+    "S_T_CLD",
+    "S_T_ISC"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_tail_eur",
+   "name": "长尾 DBMS 收入中欧洲占比",
+   "value": 0.2,
+   "low": 0.15,
+   "high": 0.25,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "参照全市场欧洲份额略低",
+   "source_ids": [
+    "S_FBI_EUR"
+   ],
+   "group": "地区分摊"
+  },
+  {
+   "id": "A_large",
+   "name": "大型组织收入占比",
+   "value": 0.684,
+   "low": 0.6,
+   "high": 0.75,
+   "unit": "%",
+   "kind": "analog",
+   "rationale": "第三方估计大型企业约占 68.4%（弱证据，口径与 Gartner 不同）",
+   "source_ids": [
+    "S_DI_LARGE"
+   ],
+   "group": "客群分摊"
+  },
+  {
+   "id": "A_rw_NAM",
+   "name": "北美占全球软件支出",
+   "value": 0.45,
+   "low": 0.4,
+   "high": 0.52,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "Gartner 未公开分地区软件支出；北美 DBMS 份额 38% 作下限参照",
+   "source_ids": [
+    "S_FBI_NAM"
+   ],
+   "group": "需求侧"
+  },
+  {
+   "id": "A_rw_EUR",
+   "name": "欧洲占全球软件支出",
+   "value": 0.25,
+   "low": 0.22,
+   "high": 0.28,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "参照欧洲 DBMS 份额 26%",
+   "source_ids": [
+    "S_FBI_EUR"
+   ],
+   "group": "需求侧"
+  },
+  {
+   "id": "A_rw_CHN",
+   "name": "中国大陆占全球软件支出",
+   "value": 0.07,
+   "low": 0.05,
+   "high": 0.09,
+   "unit": "%",
+   "kind": "derived",
+   "rationale": "中国数据库市场 94.9 亿 ÷ 全球 1,316 亿 = 7.2%（同一报告），作软件支出份额的代理",
+   "source_ids": [
+    "S_CAICT_CN",
+    "S_CAICT_GL"
+   ],
+   "group": "需求侧"
+  },
+  {
+   "id": "A_db_cap",
+   "name": "成熟时数据库在软件支出中的占比上限",
+   "value": 0.15,
+   "low": 0.12,
+   "high": 0.185,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "当前约 11%；没有直接披露。上限按数据负载继续向托管数据库集中、AI 应用增加检索与向量负载设定，区间作压力测试",
+   "source_ids": [
+    "S_G22_TOT",
+    "S_SW22"
+   ],
+   "group": "需求侧"
+  },
+  {
+   "id": "A_sc_v_c",
+   "name": "保守：数据库负载量年增速",
+   "value": 0.08,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "迁移放缓、AI 试点转生产少",
+   "source_ids": [
+    "S_G24_TOT",
+    "S_G23_TOT"
+   ],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_p_c",
+   "name": "保守：单位价格年变化",
+   "value": -0.03,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "开源替代与采购折扣压价",
+   "source_ids": [],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_u_c",
+   "name": "保守：新场景增量",
+   "value": 0.01,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "向量检索等新负载贡献小",
+   "source_ids": [],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_k_c",
+   "name": "保守：约束系数",
+   "value": 0.98,
+   "low": null,
+   "high": null,
+   "unit": "x",
+   "kind": "judgment",
+   "rationale": "预算审查与本地化合规拖慢采购，约 2% 的年拖累",
+   "source_ids": [],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_v_b",
+   "name": "中性：数据库负载量年增速",
+   "value": 0.135,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "2022–2025 全市场 CAGR 15.4% 中扣除价格与新场景",
+   "source_ids": [
+    "S_G22_TOT",
+    "S_G25_TOT"
+   ],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_p_b",
+   "name": "中性：单位价格年变化",
+   "value": -0.01,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "云服务单位价格小幅下降，被高附加值产品部分抵消",
+   "source_ids": [],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_u_b",
+   "name": "中性：新场景增量",
+   "value": 0.03,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "AI 应用带来的检索、向量与事务负载",
+   "source_ids": [
+    "S_DBX_G25"
+   ],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_v_a",
+   "name": "激进：数据库负载量年增速",
+   "value": 0.17,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "接近 2025 年 17.9% 的市场增速并持续",
+   "source_ids": [
+    "S_G25_GR",
+    "S_SW26F"
+   ],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_p_a",
+   "name": "激进：单位价格年变化",
+   "value": 0.0,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "高附加值组合抵消降价",
+   "source_ids": [],
+   "group": "scenario"
+  },
+  {
+   "id": "A_sc_u_a",
+   "name": "激进：新场景增量",
+   "value": 0.05,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "kind": "judgment",
+   "rationale": "AI 负载快速转生产",
+   "source_ids": [
+    "S_DBX_G25"
+   ],
+   "group": "scenario"
+  }
+ ],
+ "macro": {},
+ "players": [
+  {
+   "id": "P_AWS",
+   "name": "Amazon Web Services",
+   "group": "Amazon",
+   "type": "bigtech_unit",
+   "hq": "NAM",
+   "inclusion_reason": "2025 年 DBMS 收入第一",
+   "revenue": {
+    "2022": "S_AWS23/(1+S_AWS_G23)",
+    "2023": "S_AWS23",
+    "2024": {
+     "expr": "S_AWS23*(S_AWS25/S_AWS23)^(1/2)",
+     "status": "interpolated"
+    },
+    "2025": "S_AWS25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": 1,
+     "ONPREM": 0
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: AWS 的数据库收入全部来自托管服务（RDS、Aurora、DynamoDB、Redshift 等）",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   }
+  },
+  {
+   "id": "P_MS",
+   "name": "Microsoft",
+   "group": "Microsoft",
+   "type": "bigtech_unit",
+   "hq": "NAM",
+   "inclusion_reason": "DBMS 收入第二",
+   "revenue": {
+    "2022": "S_MS23/(1+S_MS_G23)",
+    "2023": "S_MS23",
+    "2024": {
+     "expr": "S_MS23*(S_MS25/S_MS23)^(1/2)",
+     "status": "interpolated"
+    },
+    "2025": "S_MS25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "default": {
+      "CLOUD": "A_ms_cl25",
+      "ONPREM": "1-A_ms_cl25"
+     },
+     "2022": {
+      "CLOUD": "A_ms_cl22",
+      "ONPREM": "1-A_ms_cl22"
+     },
+     "2023": {
+      "CLOUD": "A_ms_cl22+(A_ms_cl25-A_ms_cl22)/3",
+      "ONPREM": "1-(A_ms_cl22+(A_ms_cl25-A_ms_cl22)/3)"
+     },
+     "2024": {
+      "CLOUD": "A_ms_cl22+(A_ms_cl25-A_ms_cl22)*2/3",
+      "ONPREM": "1-(A_ms_cl22+(A_ms_cl25-A_ms_cl22)*2/3)"
+     }
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: SQL Server 许可与 Azure 数据服务的拆分未披露，2022 与 2025 两端判断、中间线性过渡",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   }
+  },
+  {
+   "id": "P_ORA",
+   "name": "Oracle",
+   "group": "Oracle",
+   "type": "listed_segment",
+   "hq": "NAM",
+   "inclusion_reason": "DBMS 收入第三",
+   "revenue": {
+    "2022": "S_ORA23/(1+S_ORA_G23)",
+    "2023": "S_ORA23",
+    "2024": "S_ORA25/(1+A_ora_g25)",
+    "2025": "S_ORA25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "default": {
+      "CLOUD": "A_ora_cl25",
+      "ONPREM": "1-A_ora_cl25"
+     },
+     "2022": {
+      "CLOUD": "A_ora_cl22",
+      "ONPREM": "1-A_ora_cl22"
+     },
+     "2023": {
+      "CLOUD": "A_ora_cl22+(A_ora_cl25-A_ora_cl22)/3",
+      "ONPREM": "1-(A_ora_cl22+(A_ora_cl25-A_ora_cl22)/3)"
+     },
+     "2024": {
+      "CLOUD": "A_ora_cl22+(A_ora_cl25-A_ora_cl22)*2/3",
+      "ONPREM": "1-(A_ora_cl22+(A_ora_cl25-A_ora_cl22)*2/3)"
+     }
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: 以本地许可和支持为主，云占比两端判断、中间线性过渡",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "2024 年由 2025 年值和两位数增速倒推，与“几年相对平稳”一致"
+  },
+  {
+   "id": "P_GOO",
+   "name": "Google",
+   "group": "Alphabet",
+   "type": "bigtech_unit",
+   "hq": "NAM",
+   "inclusion_reason": "头部四家中增长最快",
+   "revenue": {
+    "2022": "S_GOO23/(1+S_GOO_CG23)",
+    "2023": "S_GOO23",
+    "2024": {
+     "expr": "S_GOO23*(S_GOO25/S_GOO23)^(1/2)",
+     "status": "interpolated"
+    },
+    "2025": "S_GOO25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": 1,
+     "ONPREM": 0
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: Google 的数据库收入来自 BigQuery、Cloud SQL、Spanner 等托管服务",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "2022 年用云数据库增速 S_GOO_CG23 倒推，Google 数据库收入几乎都在云上"
+  },
+  {
+   "id": "P_IBM",
+   "name": "IBM",
+   "group": "IBM",
+   "type": "listed_segment",
+   "hq": "NAM",
+   "inclusion_reason": "DBMS 收入前五；2025 年并入 DataStax",
+   "revenue": {
+    "2022": "S_IBM23/(1+S_IBM_G23)",
+    "2023": "S_IBM23",
+    "2024": "S_IBM23*(1+A_ibm_g24)",
+    "2025": "S_IBM23*(1+A_ibm_g24)+S_IBM_D25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": "A_ibm_cl",
+     "ONPREM": "1-A_ibm_cl"
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: Db2 等以本地部署为主",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "2025 年增加额 S_IBM_D25 含 DataStax（S_DSX25），长尾相应扣除"
+  },
+  {
+   "id": "P_SAP",
+   "name": "SAP",
+   "group": "SAP",
+   "type": "listed_segment",
+   "hq": "EUR",
+   "inclusion_reason": "DBMS 收入第六",
+   "revenue": {
+    "2022": "S_SAP23/(1+S_SAP_G23)",
+    "2023": "S_SAP23",
+    "2024": "S_SAP23*(1+A_sap_g24)",
+    "2025": "S_SAP23*(1+A_sap_g24)*(1+A_sap_g25)"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": "A_sap_cl",
+     "ONPREM": "1-A_sap_cl"
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: HANA Cloud 与本地 HANA 并存",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   }
+  },
+  {
+   "id": "P_SNOW",
+   "name": "Snowflake",
+   "group": "Snowflake",
+   "type": "listed",
+   "hq": "NAM",
+   "inclusion_reason": "云原生挑战者，DBMS 收入第七",
+   "revenue": {
+    "2022": "S_SNOW23/(1+S_SNOW_G23)",
+    "2023": "S_SNOW23",
+    "2024": "S_SNOW23*S_SEC_SNOW_2024/S_SEC_SNOW_2023",
+    "2025": "S_SNOW23*S_SEC_SNOW_2024/S_SEC_SNOW_2023*(1+A_snow_g25)"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": 1,
+     "ONPREM": 0
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: 只提供 SaaS",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "2024 年按公司总收入增速推导；2025 年按 Gartner 口径失份额，增速低于公司总收入增速"
+  },
+  {
+   "id": "P_ALI",
+   "name": "阿里云",
+   "group": "阿里巴巴",
+   "type": "bigtech_unit",
+   "hq": "CHN",
+   "inclusion_reason": "中国厂商中 DBMS 收入最高",
+   "revenue": {
+    "2022": "S_ALI23/(1+S_ALI_G23)",
+    "2023": "S_ALI23",
+    "2024": "S_ALI23*(1+A_ali_g24)",
+    "2025": "S_ALI23*(1+A_ali_g24)*(1+A_ali_g25)"
+   },
+   "mix": {
+    "region": {
+     "NAM": 0,
+     "EUR": 0,
+     "CHN": "A_ali_chn",
+     "ROW": "1-A_ali_chn"
+    },
+    "category": {
+     "CLOUD": "A_ali_cl",
+     "ONPREM": "1-A_ali_cl"
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 收入以中国大陆为主（A_ali_chn），其余计其他地区",
+    "category": "judgment: 公有云为主，少量专有云",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   }
+  },
+  {
+   "id": "P_MDB",
+   "name": "MongoDB",
+   "group": "MongoDB",
+   "type": "listed",
+   "hq": "NAM",
+   "inclusion_reason": "文档数据库龙头，一手披露最完整",
+   "revenue": {
+    "2022": "S_MDB23/(1+S_MDB_G23)",
+    "2023": "S_MDB23",
+    "2024": "S_MDB23*S_SEC_MDB_2024/S_SEC_MDB_2023",
+    "2025": "S_MDB23*S_SEC_MDB_2024/S_SEC_MDB_2023*(1+A_mdb_g25)"
+   },
+   "mix": {
+    "region": {
+     "NAM": "S_MDB_AM25/S_SEC_MDB_2025*A_mdb_am_nam",
+     "EUR": "S_MDB_EMEA25/S_SEC_MDB_2025*A_mdb_emea_eur",
+     "CHN": 0,
+     "ROW": "1-S_MDB_AM25/S_SEC_MDB_2025*A_mdb_am_nam-S_MDB_EMEA25/S_SEC_MDB_2025*A_mdb_emea_eur"
+    },
+    "category": {
+     "default": {
+      "CLOUD": "S_MDB_ATL25/S_SEC_MDB_2025",
+      "ONPREM": "1-S_MDB_ATL25/S_SEC_MDB_2025"
+     },
+     "2022": {
+      "CLOUD": "S_MDB_ATL23/S_SEC_MDB_2023",
+      "ONPREM": "1-S_MDB_ATL23/S_SEC_MDB_2023"
+     },
+     "2023": {
+      "CLOUD": "S_MDB_ATL23/S_SEC_MDB_2023",
+      "ONPREM": "1-S_MDB_ATL23/S_SEC_MDB_2023"
+     },
+     "2024": {
+      "CLOUD": "S_MDB_ATL24/S_SEC_MDB_2024",
+      "ONPREM": "1-S_MDB_ATL24/S_SEC_MDB_2024"
+     }
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "S_MDB_AM25、S_MDB_EMEA25 10-K 地区收入；美洲和 EMEA 内部再按 A_mdb_am_nam、A_mdb_emea_eur 拆；中国大陆计 0（judgment: Atlas 未在中国大陆提供）",
+    "category": "S_MDB_ATL23–25 10-K 收入拆分：Atlas 占总收入 66%、70%、73%（2022 年沿用 2023 年比例）",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   }
+  },
+  {
+   "id": "P_DBX",
+   "name": "Databricks",
+   "group": "Databricks",
+   "type": "private",
+   "hq": "NAM",
+   "inclusion_reason": "增长最快的新进入者之一；只计 Gartner 认定的 DBMS 部分，不用公司整体运行率",
+   "revenue": {
+    "2022": "S_DBX23/(1+S_DBX_G23)",
+    "2023": "S_DBX23",
+    "2024": "S_DBX25/(1+S_DBX_G25)",
+    "2025": "S_DBX25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_gl_nam",
+     "EUR": "A_gl_eur",
+     "CHN": "A_gl_chn",
+     "ROW": "1-A_gl_nam-A_gl_eur-A_gl_chn"
+    },
+    "category": {
+     "CLOUD": 1,
+     "ONPREM": 0
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 公司未披露数据库业务的地区收入，用国际厂商共用的地区结构（A_gl_*，依据 S_FBI_NAM、S_FBI_EUR、S_CAICT_CN）；地区结果是分摊，不是观测",
+    "category": "judgment: 只提供云服务",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "Gartner 份额 2024 年 1.0%、2025 年 1.2%"
+  },
+  {
+   "id": "P_TAIL",
+   "name": "长尾（其余厂商）",
+   "group": "其他",
+   "type": "long_tail",
+   "hq": "ROW",
+   "inclusion_reason": "2023 年 Gartner 逐家列出的其余 27 项（含华为、腾讯与 Other Vendors 合计），逐项相加，不是总额减已列玩家",
+   "revenue": {
+    "2022": "(S_HW23+S_T_TEN+S_T_TDC+S_T_CLD+S_T_ISC+S_T_PRG+S_T_DSX+S_T_RDS+S_T_FUJ+S_T_CBS+S_T_N4J+S_T_HPE+S_T_EDB+S_T_RKT+S_T_CRL+S_T_SGS+S_T_HIT+S_T_VMW+S_T_TGR+S_T_INF+S_T_AER+S_T_MRA+S_T_OTX+S_T_PCP+S_T_BRC+S_T_CLH+S_T_OTH)/(1+A_tail_g23)",
+    "2023": "S_HW23+S_T_TEN+S_T_TDC+S_T_CLD+S_T_ISC+S_T_PRG+S_T_DSX+S_T_RDS+S_T_FUJ+S_T_CBS+S_T_N4J+S_T_HPE+S_T_EDB+S_T_RKT+S_T_CRL+S_T_SGS+S_T_HIT+S_T_VMW+S_T_TGR+S_T_INF+S_T_AER+S_T_MRA+S_T_OTX+S_T_PCP+S_T_BRC+S_T_CLH+S_T_OTH",
+    "2024": "(S_HW23+S_T_TEN+S_T_TDC+S_T_CLD+S_T_ISC+S_T_PRG+S_T_DSX+S_T_RDS+S_T_FUJ+S_T_CBS+S_T_N4J+S_T_HPE+S_T_EDB+S_T_RKT+S_T_CRL+S_T_SGS+S_T_HIT+S_T_VMW+S_T_TGR+S_T_INF+S_T_AER+S_T_MRA+S_T_OTX+S_T_PCP+S_T_BRC+S_T_CLH+S_T_OTH)*(1+A_tail_g24)",
+    "2025": "(S_HW23+S_T_TEN+S_T_TDC+S_T_CLD+S_T_ISC+S_T_PRG+S_T_DSX+S_T_RDS+S_T_FUJ+S_T_CBS+S_T_N4J+S_T_HPE+S_T_EDB+S_T_RKT+S_T_CRL+S_T_SGS+S_T_HIT+S_T_VMW+S_T_TGR+S_T_INF+S_T_AER+S_T_MRA+S_T_OTX+S_T_PCP+S_T_BRC+S_T_CLH+S_T_OTH)*(1+A_tail_g24)*(1+A_tail_g25)-S_DSX25"
+   },
+   "mix": {
+    "region": {
+     "NAM": "A_tail_nam",
+     "EUR": "A_tail_eur",
+     "CHN": "A_tail_chn",
+     "ROW": "1-A_tail_nam-A_tail_eur-A_tail_chn"
+    },
+    "category": {
+     "CLOUD": "A_tail_cl",
+     "ONPREM": "1-A_tail_cl"
+    },
+    "segment": {
+     "LARGE": "A_large",
+     "SMB": "1-A_large"
+    }
+   },
+   "mix_basis": {
+    "region": "judgment: 按长尾厂商构成判断；中国大陆份额由华为、腾讯、PingCAP 的占比推得（A_tail_chn）",
+    "category": "judgment: 许可型厂商为主，也有云原生厂商",
+    "segment": "S_DI_LARGE 第三方客群结构（弱证据），所有厂商共用"
+   },
+   "notes": "2025 年扣除并入 IBM 的 DataStax"
+  }
+ ],
+ "screened_out": [
+  {
+   "name": "Salesforce Data Cloud",
+   "reason": "客户数据平台，不在 Gartner DBMS 口径内"
+  },
+  {
+   "name": "Palantir",
+   "reason": "分析与运营平台，数据库只是内部组件，不单独计费"
+  },
+  {
+   "name": "Supabase、Neon 等新兴托管 Postgres",
+   "reason": "单家收入小，已包含在 Other Vendors 合计中，避免重复"
+  }
+ ],
+ "topdown": {
+  "cells": [
+   {
+    "regions": [
+     "NAM",
+     "EUR",
+     "CHN"
+    ],
+    "segment": "LARGE",
+    "kind": "pool",
+    "base": {
+     "2022": "S_SW22*A_rw_{r}*A_large",
+     "2023": "S_SW23*A_rw_{r}*A_large",
+     "2024": "S_SW24*A_rw_{r}*A_large",
+     "2025": "S_SW25*A_rw_{r}*A_large"
+    },
+    "share": {
+     "current": "(S_G22_TOT/S_SW22+S_G23_TOT/S_SW23)/2",
+     "ceiling": "A_db_cap"
+    }
+   },
+   {
+    "regions": [
+     "NAM",
+     "EUR",
+     "CHN"
+    ],
+    "segment": "SMB",
+    "kind": "pool",
+    "base": {
+     "2022": "S_SW22*A_rw_{r}*(1-A_large)",
+     "2023": "S_SW23*A_rw_{r}*(1-A_large)",
+     "2024": "S_SW24*A_rw_{r}*(1-A_large)",
+     "2025": "S_SW25*A_rw_{r}*(1-A_large)"
+    },
+    "share": {
+     "current": "(S_G22_TOT/S_SW22+S_G23_TOT/S_SW23)/2",
+     "ceiling": "A_db_cap"
+    }
+   },
+   {
+    "regions": [
+     "ROW"
+    ],
+    "segment": "LARGE",
+    "kind": "pool",
+    "base": {
+     "2022": "S_SW22*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*A_large",
+     "2023": "S_SW23*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*A_large",
+     "2024": "S_SW24*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*A_large",
+     "2025": "S_SW25*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*A_large"
+    },
+    "share": {
+     "current": "(S_G22_TOT/S_SW22+S_G23_TOT/S_SW23)/2",
+     "ceiling": "A_db_cap"
+    }
+   },
+   {
+    "regions": [
+     "ROW"
+    ],
+    "segment": "SMB",
+    "kind": "pool",
+    "base": {
+     "2022": "S_SW22*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*(1-A_large)",
+     "2023": "S_SW23*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*(1-A_large)",
+     "2024": "S_SW24*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*(1-A_large)",
+     "2025": "S_SW25*(1-A_rw_NAM-A_rw_EUR-A_rw_CHN)*(1-A_large)"
+    },
+    "share": {
+     "current": "(S_G22_TOT/S_SW22+S_G23_TOT/S_SW23)/2",
+     "ceiling": "A_db_cap"
+    }
+   }
+  ]
+ },
+ "reconciliation_notes": [
+  {
+   "region": "CHN",
+   "segment": "LARGE",
+   "note": "需求侧中国份额取自信通院（A_rw_CHN），自下而上低约 20%：多数本土厂商未出现在 Gartner 逐家清单中"
+  },
+  {
+   "region": "CHN",
+   "segment": "SMB",
+   "note": "同大型组织"
+  }
+ ],
+ "calibration": {
+  "leader_checks": [
+   {
+    "name": "AWS 收入 ÷ Gartner 隐含份额",
+    "revenue": "S_AWS25",
+    "share": {
+     "point": "S_AWS25/S_G25_TOT"
+    },
+    "note": "同一机构的分子和分母，只检查玩家口径与总额口径是否一致"
+   }
+  ],
+  "external": [
+   {
+    "name": "Gartner 2025",
+    "value": "S_G25_TOT",
+    "definition": "Gartner DBMS 全球收入，与本模型口径一致"
+   },
+   {
+    "name": "中国信通院 2025",
+    "value": "S_CAICT_GL",
+    "definition": "信通院全球数据库市场，口径略窄"
+   },
+   {
+    "name": "Fortune Business Insights 2025",
+    "value": "S_FBI_TOT",
+    "definition": "第三方研报，口径未完全披露"
+   }
+  ]
+ },
+ "subject": null,
+ "scenarios": {
+  "cases": {
+   "conservative": {
+    "rationale": "迁移放缓、开源与折扣压价、AI 负载转生产慢",
+    "drivers": [
+     {
+      "scope": {},
+      "volume": "A_sc_v_c",
+      "price": "A_sc_p_c",
+      "uplift": "A_sc_u_c",
+      "constraint": "A_sc_k_c",
+      "rationale": "量增速低于 2022–2025 历史，价格每年降 3%，约束 0.98 表示约 2% 的年拖累"
+     }
+    ]
+   },
+   "base": {
+    "rationale": "延续 2022–2025 年约 15% 的增长，AI 负载带来小幅增量",
+    "drivers": [
+     {
+      "scope": {},
+      "volume": "A_sc_v_b",
+      "price": "A_sc_p_b",
+      "uplift": "A_sc_u_b",
+      "rationale": "量增速取历史 CAGR 扣除价格与新场景，约束为 1"
+     }
+    ]
+   },
+   "aggressive": {
+    "rationale": "AI 应用负载快速转生产，软件预算按 Gartner 2026 预测继续扩大",
+    "drivers": [
+     {
+      "scope": {},
+      "volume": "A_sc_v_a",
+      "price": "A_sc_p_a",
+      "uplift": "A_sc_u_a",
+      "rationale": "量增速接近 2025 年市场增速，价格持平"
+     }
+    ]
+   }
+  }
+ },
+ "narrative": {
+  "key_findings": [
+   "2025 年全球 DBMS 当前规模约 1,359 亿美元（10 家具名厂商加长尾，长尾为 Gartner 逐家列出的 27 项相加），比 Gartner 的 1,402 亿美元（S_G25_TOT）低 3.1%；2022–2025 年复合增长 14.3%。",
+   "云托管占比从 2022 年的 58.7% 升到 2025 年的 68.6%，比 Gartner 公布的 55.2%、61%、64%、67%（S_G22_CLD、S_G23_CLD、S_G24_CLD、S_G25_CLD）各高 1.3–3.5 个百分点；自管收入金额仍从 376 亿增至 427 亿美元。",
+   "集中度高且稳定：2025 年 CR3 67.4%、CR5 82.0%、HHI 1,758；份额在头部内部移动，Google 从 8.4% 升到 11.2%，Oracle 从 18.6% 降到 15.2%，Databricks 从 0.6% 升到 1.2%。",
+   "中国大陆自下而上约 77 亿美元，比中国信通院的 94.9 亿美元（S_CAICT_CN）低 19.1%：国际厂商在中国份额小，而多数本土厂商没有出现在 Gartner 的逐家清单里，这个差距是真实的口径缺口，不去配平。",
+   "中性情景 2028 年约 2,107 亿美元（年复合 15.7%），高于按 2025 年软件支出算的静态天花板 1,906 亿美元；实现它需要软件支出至少约 1.40 万亿美元，而 Gartner 对 2026 年的预测已有 1.468 万亿美元（S_SW26F），所以超出来自预算扩张，不是天花板矛盾。"
+  ],
+  "structure": "按部署方式，云托管 68.6%、自管 31.4%；按地区，北美 43.5%、欧洲 25.9%、中国大陆 5.7%、其他地区 25.0%。地区结构对国际厂商是共用权重的分摊，只有 MongoDB 用 10-K 地区收入，阿里云与长尾按本土占比判断。",
+  "change": "2022–2025 年市场从约 910 亿增至 1,359 亿美元，增量主要来自云托管；超大规模云厂商（AWS、Microsoft、Google）合计份额从 58.9% 升到 63.3%。",
+  "competition": "头部三家都是云平台，数据库是平台捆绑的一部分；独立厂商里 Snowflake、MongoDB、Databricks 靠单一产品的规模化增长，但 2025 年只有 Databricks 明显提升份额。并购改变统计归属（DataStax 2025 年并入 IBM），不代表新增需求。",
+  "ksf": [
+   {
+    "capability": "与云平台捆绑的托管服务",
+    "metric": "云托管收入占比",
+    "effect": "迁移负载按用量计费，单客户收入随负载增长",
+    "evidence": "S_G25_CLD 云占比 67%；AWS、Google 收入全部来自托管服务"
+   },
+   {
+    "capability": "新负载（分析、AI 检索）的产品覆盖",
+    "metric": "DBMS 收入增速高于市场",
+    "effect": "从既有厂商手中拿到增量份额",
+    "evidence": "S_DBX_G25 Databricks 增速 36.1%，份额 1.0% → 1.2%"
+   },
+   {
+    "capability": "存量大客户的许可与支持",
+    "metric": "自管收入金额",
+    "effect": "份额下降但现金流稳定",
+    "evidence": "Oracle 2024 年接近持平、2025 年回到两位数增长（S_ORA25）"
+   }
+  ],
+  "falsifiers": [
+   {
+    "indicator": "Gartner 公布的云部署支出占比",
+    "threshold": "2026 年不高于 69%",
+    "direction": "低于阈值则下调中性情景的量增速和 Microsoft、Oracle 的云占比假设"
+   },
+   {
+    "indicator": "Databricks DBMS 收入增速",
+    "threshold": "连续两年低于全市场增速",
+    "direction": "低于阈值则撤回“新进入者持续抢份额”的判断"
+   }
+  ],
+  "fragile_assumptions": [
+   "A_db_cap",
+   "A_gl_nam",
+   "A_ms_cl25"
+  ],
+  "limitations": [
+   "头部厂商收入来自 Gartner 数据的二手转引（媒体与分析师帖文），一手披露只有 Snowflake、MongoDB 的财报。",
+   "需求侧“当前份额”取自 Gartner 2022–2023 年 DBMS 总额 ÷ 软件支出，与自下而上同源，对账一致只说明算术与增长同步，不是独立验证。",
+   "国际厂商的地区和客群拆分是分摊，不是观测。",
+   "2024 年 AWS、Microsoft、Google 为两端几何插值。"
+  ]
+ }
+}

@@ -1,0 +1,1624 @@
+{
+ "version": "2026-12",
+ "note": "Default 10-region scheme. Built from World Bank country metadata (https://api.worldbank.org/v2/country?format=json&per_page=400); TWN added manually because WDI does not publish it. Edit dimensions.regions[].countries in model.json to customize.",
+ "regions": [
+  {
+   "id": "NAM",
+   "name_zh": "北美",
+   "name_en": "North America",
+   "countries": [
+    "BMU",
+    "CAN",
+    "USA"
+   ]
+  },
+  {
+   "id": "CHN",
+   "name_zh": "中国大陆",
+   "name_en": "Mainland China",
+   "countries": [
+    "CHN"
+   ]
+  },
+  {
+   "id": "JPN",
+   "name_zh": "日本",
+   "name_en": "Japan",
+   "countries": [
+    "JPN"
+   ]
+  },
+  {
+   "id": "KOR",
+   "name_zh": "韩国",
+   "name_en": "South Korea",
+   "countries": [
+    "KOR"
+   ]
+  },
+  {
+   "id": "IND",
+   "name_zh": "印度",
+   "name_en": "India",
+   "countries": [
+    "IND"
+   ]
+  },
+  {
+   "id": "SEA",
+   "name_zh": "东南亚",
+   "name_en": "Southeast Asia",
+   "countries": [
+    "BRN",
+    "IDN",
+    "KHM",
+    "LAO",
+    "MMR",
+    "MYS",
+    "PHL",
+    "SGP",
+    "THA",
+    "TLS",
+    "VNM"
+   ]
+  },
+  {
+   "id": "EUR",
+   "name_zh": "欧洲",
+   "name_en": "Europe",
+   "countries": [
+    "ALB",
+    "AND",
+    "ARM",
+    "AUT",
+    "AZE",
+    "BEL",
+    "BGR",
+    "BIH",
+    "BLR",
+    "CHE",
+    "CHI",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "EST",
+    "FIN",
+    "FRA",
+    "FRO",
+    "GBR",
+    "GEO",
+    "GIB",
+    "GRC",
+    "GRL",
+    "HRV",
+    "HUN",
+    "IMN",
+    "IRL",
+    "ISL",
+    "ITA",
+    "LIE",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MCO",
+    "MDA",
+    "MKD",
+    "MLT",
+    "MNE",
+    "NLD",
+    "NOR",
+    "POL",
+    "PRT",
+    "ROU",
+    "RUS",
+    "SMR",
+    "SRB",
+    "SVK",
+    "SVN",
+    "SWE",
+    "TUR",
+    "UKR",
+    "XKX"
+   ]
+  },
+  {
+   "id": "LAT",
+   "name_zh": "拉美",
+   "name_en": "Latin America",
+   "countries": [
+    "ABW",
+    "ARG",
+    "ATG",
+    "BHS",
+    "BLZ",
+    "BOL",
+    "BRA",
+    "BRB",
+    "CHL",
+    "COL",
+    "CRI",
+    "CUB",
+    "CUW",
+    "CYM",
+    "DMA",
+    "DOM",
+    "ECU",
+    "GRD",
+    "GTM",
+    "GUY",
+    "HND",
+    "HTI",
+    "JAM",
+    "KNA",
+    "LCA",
+    "MAF",
+    "MEX",
+    "NIC",
+    "PAN",
+    "PER",
+    "PRI",
+    "PRY",
+    "SLV",
+    "SUR",
+    "SXM",
+    "TCA",
+    "TTO",
+    "URY",
+    "VCT",
+    "VEN",
+    "VGB",
+    "VIR"
+   ]
+  },
+  {
+   "id": "MEA",
+   "name_zh": "中东与非洲",
+   "name_en": "Middle East & Africa",
+   "countries": [
+    "AGO",
+    "ARE",
+    "BDI",
+    "BEN",
+    "BFA",
+    "BHR",
+    "BWA",
+    "CAF",
+    "CIV",
+    "CMR",
+    "COD",
+    "COG",
+    "COM",
+    "CPV",
+    "DJI",
+    "DZA",
+    "EGY",
+    "ERI",
+    "ETH",
+    "GAB",
+    "GHA",
+    "GIN",
+    "GMB",
+    "GNB",
+    "GNQ",
+    "IRN",
+    "IRQ",
+    "ISR",
+    "JOR",
+    "KEN",
+    "KWT",
+    "LBN",
+    "LBR",
+    "LBY",
+    "LSO",
+    "MAR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "MRT",
+    "MUS",
+    "MWI",
+    "NAM",
+    "NER",
+    "NGA",
+    "OMN",
+    "PSE",
+    "QAT",
+    "RWA",
+    "SAU",
+    "SDN",
+    "SEN",
+    "SLE",
+    "SOM",
+    "SSD",
+    "STP",
+    "SWZ",
+    "SYC",
+    "SYR",
+    "TCD",
+    "TGO",
+    "TUN",
+    "TZA",
+    "UGA",
+    "YEM",
+    "ZAF",
+    "ZMB",
+    "ZWE"
+   ]
+  },
+  {
+   "id": "OAP",
+   "name_zh": "其他亚太",
+   "name_en": "Other Asia-Pacific",
+   "countries": [
+    "AFG",
+    "ASM",
+    "AUS",
+    "BGD",
+    "BTN",
+    "FJI",
+    "FSM",
+    "GUM",
+    "HKG",
+    "KAZ",
+    "KGZ",
+    "KIR",
+    "LKA",
+    "MAC",
+    "MDV",
+    "MHL",
+    "MNG",
+    "MNP",
+    "NCL",
+    "NPL",
+    "NRU",
+    "NZL",
+    "PAK",
+    "PLW",
+    "PNG",
+    "PRK",
+    "PYF",
+    "SLB",
+    "TJK",
+    "TKM",
+    "TON",
+    "TUV",
+    "TWN",
+    "UZB",
+    "VUT",
+    "WSM"
+   ]
+  }
+ ],
+ "key_countries": [
+  "USA",
+  "CHN",
+  "JPN",
+  "DEU",
+  "GBR",
+  "FRA",
+  "IND",
+  "KOR",
+  "CAN",
+  "BRA",
+  "ITA",
+  "AUS",
+  "ESP",
+  "MEX",
+  "IDN",
+  "RUS",
+  "TUR",
+  "SAU"
+ ],
+ "countries": {
+  "ABW": {
+   "name_en": "Aruba",
+   "name_zh": "阿鲁巴",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "AFG": {
+   "name_en": "Afghanistan",
+   "name_zh": "阿富汗",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "OAP"
+  },
+  "AGO": {
+   "name_en": "Angola",
+   "name_zh": "安哥拉",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "ALB": {
+   "name_en": "Albania",
+   "name_zh": "阿尔巴尼亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "AND": {
+   "name_en": "Andorra",
+   "name_zh": "安道尔共和国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "ARE": {
+   "name_en": "United Arab Emirates",
+   "name_zh": "阿拉伯联合酋长国",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ARG": {
+   "name_en": "Argentina",
+   "name_zh": "阿根廷",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "ARM": {
+   "name_en": "Armenia",
+   "name_zh": "亚美尼亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "ASM": {
+   "name_en": "American Samoa",
+   "name_zh": "美属萨摩亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "ATG": {
+   "name_en": "Antigua and Barbuda",
+   "name_zh": "安提瓜和巴布达",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "AUS": {
+   "name_en": "Australia",
+   "name_zh": "澳大利亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "AUT": {
+   "name_en": "Austria",
+   "name_zh": "奥地利",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "AZE": {
+   "name_en": "Azerbaijan",
+   "name_zh": "阿塞拜疆",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "BDI": {
+   "name_en": "Burundi",
+   "name_zh": "布隆迪",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "BEL": {
+   "name_en": "Belgium",
+   "name_zh": "比利时",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "BEN": {
+   "name_en": "Benin",
+   "name_zh": "贝宁",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "BFA": {
+   "name_en": "Burkina Faso",
+   "name_zh": "布基纳法索",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "BGD": {
+   "name_en": "Bangladesh",
+   "name_zh": "孟加拉国",
+   "wb_region": "South Asia",
+   "region": "OAP"
+  },
+  "BGR": {
+   "name_en": "Bulgaria",
+   "name_zh": "保加利亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "BHR": {
+   "name_en": "Bahrain",
+   "name_zh": "巴林",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "BHS": {
+   "name_en": "Bahamas, The",
+   "name_zh": "巴哈马",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "BIH": {
+   "name_en": "Bosnia and Herzegovina",
+   "name_zh": "波斯尼亚和黑塞哥维那",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "BLR": {
+   "name_en": "Belarus",
+   "name_zh": "白俄罗斯",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "BLZ": {
+   "name_en": "Belize",
+   "name_zh": "伯利兹",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "BMU": {
+   "name_en": "Bermuda",
+   "name_zh": "百慕大",
+   "wb_region": "North America",
+   "region": "NAM"
+  },
+  "BOL": {
+   "name_en": "Bolivia",
+   "name_zh": "玻利维亚",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "BRA": {
+   "name_en": "Brazil",
+   "name_zh": "巴西",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "BRB": {
+   "name_en": "Barbados",
+   "name_zh": "巴巴多斯",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "BRN": {
+   "name_en": "Brunei Darussalam",
+   "name_zh": "文莱达鲁萨兰国",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "BTN": {
+   "name_en": "Bhutan",
+   "name_zh": "不丹",
+   "wb_region": "South Asia",
+   "region": "OAP"
+  },
+  "BWA": {
+   "name_en": "Botswana",
+   "name_zh": "博茨瓦纳",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "CAF": {
+   "name_en": "Central African Republic",
+   "name_zh": "中非共和国",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "CAN": {
+   "name_en": "Canada",
+   "name_zh": "加拿大",
+   "wb_region": "North America",
+   "region": "NAM"
+  },
+  "CHE": {
+   "name_en": "Switzerland",
+   "name_zh": "瑞士",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "CHI": {
+   "name_en": "Channel Islands",
+   "name_zh": "海峡群岛",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "CHL": {
+   "name_en": "Chile",
+   "name_zh": "智利",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "CHN": {
+   "name_en": "China",
+   "name_zh": "中国",
+   "wb_region": "East Asia & Pacific",
+   "region": "CHN"
+  },
+  "CIV": {
+   "name_en": "Cote d'Ivoire",
+   "name_zh": "科特迪瓦",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "CMR": {
+   "name_en": "Cameroon",
+   "name_zh": "喀麦隆",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "COD": {
+   "name_en": "Congo, Dem. Rep.",
+   "name_zh": "刚果（金）",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "COG": {
+   "name_en": "Congo, Rep.",
+   "name_zh": "刚果（布）",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "COL": {
+   "name_en": "Colombia",
+   "name_zh": "哥伦比亚",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "COM": {
+   "name_en": "Comoros",
+   "name_zh": "科摩罗",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "CPV": {
+   "name_en": "Cabo Verde",
+   "name_zh": "佛得角",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "CRI": {
+   "name_en": "Costa Rica",
+   "name_zh": "哥斯达黎加",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "CUB": {
+   "name_en": "Cuba",
+   "name_zh": "古巴",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "CUW": {
+   "name_en": "Curacao",
+   "name_zh": "库拉索",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "CYM": {
+   "name_en": "Cayman Islands",
+   "name_zh": "开曼群岛",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "CYP": {
+   "name_en": "Cyprus",
+   "name_zh": "塞浦路斯",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "CZE": {
+   "name_en": "Czechia",
+   "name_zh": "捷克共和国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "DEU": {
+   "name_en": "Germany",
+   "name_zh": "德国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "DJI": {
+   "name_en": "Djibouti",
+   "name_zh": "吉布提",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "DMA": {
+   "name_en": "Dominica",
+   "name_zh": "多米尼克",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "DNK": {
+   "name_en": "Denmark",
+   "name_zh": "丹麦",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "DOM": {
+   "name_en": "Dominican Republic",
+   "name_zh": "多米尼加共和国",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "DZA": {
+   "name_en": "Algeria",
+   "name_zh": "阿尔及利亚",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ECU": {
+   "name_en": "Ecuador",
+   "name_zh": "厄瓜多尔",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "EGY": {
+   "name_en": "Egypt, Arab Rep.",
+   "name_zh": "阿拉伯埃及共和国",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ERI": {
+   "name_en": "Eritrea",
+   "name_zh": "厄立特里亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "ESP": {
+   "name_en": "Spain",
+   "name_zh": "西班牙",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "EST": {
+   "name_en": "Estonia",
+   "name_zh": "爱沙尼亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "ETH": {
+   "name_en": "Ethiopia",
+   "name_zh": "埃塞俄比亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "FIN": {
+   "name_en": "Finland",
+   "name_zh": "芬兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "FJI": {
+   "name_en": "Fiji",
+   "name_zh": "斐济",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "FRA": {
+   "name_en": "France",
+   "name_zh": "法国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "FRO": {
+   "name_en": "Faroe Islands",
+   "name_zh": "法罗群岛",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "FSM": {
+   "name_en": "Micronesia, Fed. Sts.",
+   "name_zh": "密克罗尼西亚联邦",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "GAB": {
+   "name_en": "Gabon",
+   "name_zh": "加蓬",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GBR": {
+   "name_en": "United Kingdom",
+   "name_zh": "英国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "GEO": {
+   "name_en": "Georgia",
+   "name_zh": "格鲁吉亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "GHA": {
+   "name_en": "Ghana",
+   "name_zh": "加纳",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GIB": {
+   "name_en": "Gibraltar",
+   "name_zh": "直布罗陀",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "GIN": {
+   "name_en": "Guinea",
+   "name_zh": "几内亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GMB": {
+   "name_en": "Gambia, The",
+   "name_zh": "冈比亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GNB": {
+   "name_en": "Guinea-Bissau",
+   "name_zh": "几内亚比绍共和国",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GNQ": {
+   "name_en": "Equatorial Guinea",
+   "name_zh": "赤道几内亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "GRC": {
+   "name_en": "Greece",
+   "name_zh": "希腊",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "GRD": {
+   "name_en": "Grenada",
+   "name_zh": "格林纳达",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "GRL": {
+   "name_en": "Greenland",
+   "name_zh": "格陵兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "GTM": {
+   "name_en": "Guatemala",
+   "name_zh": "危地马拉",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "GUM": {
+   "name_en": "Guam",
+   "name_zh": "关岛",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "GUY": {
+   "name_en": "Guyana",
+   "name_zh": "圭亚那",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "HKG": {
+   "name_en": "Hong Kong SAR, China",
+   "name_zh": "中国香港特别行政区",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "HND": {
+   "name_en": "Honduras",
+   "name_zh": "洪都拉斯",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "HRV": {
+   "name_en": "Croatia",
+   "name_zh": "克罗地亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "HTI": {
+   "name_en": "Haiti",
+   "name_zh": "海地",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "HUN": {
+   "name_en": "Hungary",
+   "name_zh": "匈牙利",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "IDN": {
+   "name_en": "Indonesia",
+   "name_zh": "印度尼西亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "IMN": {
+   "name_en": "Isle of Man",
+   "name_zh": "马恩岛",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "IND": {
+   "name_en": "India",
+   "name_zh": "印度",
+   "wb_region": "South Asia",
+   "region": "IND"
+  },
+  "IRL": {
+   "name_en": "Ireland",
+   "name_zh": "爱尔兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "IRN": {
+   "name_en": "Iran, Islamic Rep.",
+   "name_zh": "伊朗伊斯兰共和国 ",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "IRQ": {
+   "name_en": "Iraq",
+   "name_zh": "伊拉克",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ISL": {
+   "name_en": "Iceland",
+   "name_zh": "冰岛",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "ISR": {
+   "name_en": "Israel",
+   "name_zh": "以色列",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ITA": {
+   "name_en": "Italy",
+   "name_zh": "意大利",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "JAM": {
+   "name_en": "Jamaica",
+   "name_zh": "牙买加",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "JOR": {
+   "name_en": "Jordan",
+   "name_zh": "约旦",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "JPN": {
+   "name_en": "Japan",
+   "name_zh": "日本",
+   "wb_region": "East Asia & Pacific",
+   "region": "JPN"
+  },
+  "KAZ": {
+   "name_en": "Kazakhstan",
+   "name_zh": "哈萨克斯坦",
+   "wb_region": "Europe & Central Asia",
+   "region": "OAP"
+  },
+  "KEN": {
+   "name_en": "Kenya",
+   "name_zh": "肯尼亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "KGZ": {
+   "name_en": "Kyrgyz Republic",
+   "name_zh": "吉尔吉斯斯坦",
+   "wb_region": "Europe & Central Asia",
+   "region": "OAP"
+  },
+  "KHM": {
+   "name_en": "Cambodia",
+   "name_zh": "柬埔寨",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "KIR": {
+   "name_en": "Kiribati",
+   "name_zh": "基里巴斯",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "KNA": {
+   "name_en": "St. Kitts and Nevis",
+   "name_zh": "圣基茨和尼维斯",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "KOR": {
+   "name_en": "Korea, Rep.",
+   "name_zh": "大韩民国",
+   "wb_region": "East Asia & Pacific",
+   "region": "KOR"
+  },
+  "KWT": {
+   "name_en": "Kuwait",
+   "name_zh": "科威特",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "LAO": {
+   "name_en": "Lao PDR",
+   "name_zh": "老挝",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "LBN": {
+   "name_en": "Lebanon",
+   "name_zh": "黎巴嫩",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "LBR": {
+   "name_en": "Liberia",
+   "name_zh": "利比里亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "LBY": {
+   "name_en": "Libya",
+   "name_zh": "利比亚",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "LCA": {
+   "name_en": "St. Lucia",
+   "name_zh": "圣卢西亚",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "LIE": {
+   "name_en": "Liechtenstein",
+   "name_zh": "列支敦士登",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "LKA": {
+   "name_en": "Sri Lanka",
+   "name_zh": "斯里兰卡",
+   "wb_region": "South Asia",
+   "region": "OAP"
+  },
+  "LSO": {
+   "name_en": "Lesotho",
+   "name_zh": "莱索托",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "LTU": {
+   "name_en": "Lithuania",
+   "name_zh": "立陶宛",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "LUX": {
+   "name_en": "Luxembourg",
+   "name_zh": "卢森堡",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "LVA": {
+   "name_en": "Latvia",
+   "name_zh": "拉脱维亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "MAC": {
+   "name_en": "Macao SAR, China",
+   "name_zh": "中国澳门特别行政区",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "MAF": {
+   "name_en": "St. Martin (French part)",
+   "name_zh": "圣马丁（法属）",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "MAR": {
+   "name_en": "Morocco",
+   "name_zh": "摩洛哥",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "MCO": {
+   "name_en": "Monaco",
+   "name_zh": "摩纳哥",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "MDA": {
+   "name_en": "Moldova",
+   "name_zh": "摩尔多瓦",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "MDG": {
+   "name_en": "Madagascar",
+   "name_zh": "马达加斯加",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MDV": {
+   "name_en": "Maldives",
+   "name_zh": "马尔代夫",
+   "wb_region": "South Asia",
+   "region": "OAP"
+  },
+  "MEX": {
+   "name_en": "Mexico",
+   "name_zh": "墨西哥",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "MHL": {
+   "name_en": "Marshall Islands",
+   "name_zh": "马绍尔群岛",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "MKD": {
+   "name_en": "North Macedonia",
+   "name_zh": "北马其顿",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "MLI": {
+   "name_en": "Mali",
+   "name_zh": "马里",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MLT": {
+   "name_en": "Malta",
+   "name_zh": "马耳他",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "EUR"
+  },
+  "MMR": {
+   "name_en": "Myanmar",
+   "name_zh": "缅甸",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "MNE": {
+   "name_en": "Montenegro",
+   "name_zh": "黑山",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "MNG": {
+   "name_en": "Mongolia",
+   "name_zh": "蒙古",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "MNP": {
+   "name_en": "Northern Mariana Islands",
+   "name_zh": "北马里亚纳群岛",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "MOZ": {
+   "name_en": "Mozambique",
+   "name_zh": "莫桑比克",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MRT": {
+   "name_en": "Mauritania",
+   "name_zh": "毛里塔尼亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MUS": {
+   "name_en": "Mauritius",
+   "name_zh": "毛里求斯",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MWI": {
+   "name_en": "Malawi",
+   "name_zh": "马拉维",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "MYS": {
+   "name_en": "Malaysia",
+   "name_zh": "马来西亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "NAM": {
+   "name_en": "Namibia",
+   "name_zh": "纳米比亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "NCL": {
+   "name_en": "New Caledonia",
+   "name_zh": "新喀里多尼亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "NER": {
+   "name_en": "Niger",
+   "name_zh": "尼日尔",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "NGA": {
+   "name_en": "Nigeria",
+   "name_zh": "尼日利亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "NIC": {
+   "name_en": "Nicaragua",
+   "name_zh": "尼加拉瓜",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "NLD": {
+   "name_en": "Netherlands",
+   "name_zh": "荷兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "NOR": {
+   "name_en": "Norway",
+   "name_zh": "挪威",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "NPL": {
+   "name_en": "Nepal",
+   "name_zh": "尼泊尔",
+   "wb_region": "South Asia",
+   "region": "OAP"
+  },
+  "NRU": {
+   "name_en": "Naoero",
+   "name_zh": "瑙魯",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "NZL": {
+   "name_en": "New Zealand",
+   "name_zh": "新西兰",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "OMN": {
+   "name_en": "Oman",
+   "name_zh": "阿曼",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "PAK": {
+   "name_en": "Pakistan",
+   "name_zh": "巴基斯坦",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "OAP"
+  },
+  "PAN": {
+   "name_en": "Panama",
+   "name_zh": "巴拿马",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "PER": {
+   "name_en": "Peru",
+   "name_zh": "秘鲁",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "PHL": {
+   "name_en": "Philippines",
+   "name_zh": "菲律宾",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "PLW": {
+   "name_en": "Palau",
+   "name_zh": "帕劳",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "PNG": {
+   "name_en": "Papua New Guinea",
+   "name_zh": "巴布亚新几内亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "POL": {
+   "name_en": "Poland",
+   "name_zh": "波兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "PRI": {
+   "name_en": "Puerto Rico (US)",
+   "name_zh": "波多黎各",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "PRK": {
+   "name_en": "Korea, Dem. People's Rep.",
+   "name_zh": "朝鲜民主主义人民共和国",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "PRT": {
+   "name_en": "Portugal",
+   "name_zh": "葡萄牙",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "PRY": {
+   "name_en": "Paraguay",
+   "name_zh": "巴拉圭",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "PSE": {
+   "name_en": "West Bank and Gaza",
+   "name_zh": "约旦河西岸和加沙",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "PYF": {
+   "name_en": "French Polynesia",
+   "name_zh": "法属波利尼西亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "QAT": {
+   "name_en": "Qatar",
+   "name_zh": "卡塔尔",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ROU": {
+   "name_en": "Romania",
+   "name_zh": "罗马尼亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "RUS": {
+   "name_en": "Russian Federation",
+   "name_zh": "俄罗斯联邦",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "RWA": {
+   "name_en": "Rwanda",
+   "name_zh": "卢旺达",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SAU": {
+   "name_en": "Saudi Arabia",
+   "name_zh": "沙特阿拉伯",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "SDN": {
+   "name_en": "Sudan",
+   "name_zh": "苏丹",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SEN": {
+   "name_en": "Senegal",
+   "name_zh": "塞内加尔",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SGP": {
+   "name_en": "Singapore",
+   "name_zh": "新加坡",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "SLB": {
+   "name_en": "Solomon Islands",
+   "name_zh": "所罗门群岛",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "SLE": {
+   "name_en": "Sierra Leone",
+   "name_zh": "塞拉利昂",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SLV": {
+   "name_en": "El Salvador",
+   "name_zh": "萨尔瓦多",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "SMR": {
+   "name_en": "San Marino",
+   "name_zh": "圣马力诺",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "SOM": {
+   "name_en": "Somalia, Fed. Rep.",
+   "name_zh": "索马里联邦共和国",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SRB": {
+   "name_en": "Serbia",
+   "name_zh": "塞尔维亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "SSD": {
+   "name_en": "South Sudan",
+   "name_zh": "南苏丹",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "STP": {
+   "name_en": "Sao Tome and Principe",
+   "name_zh": "圣多美和普林西比",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SUR": {
+   "name_en": "Suriname",
+   "name_zh": "苏里南",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "SVK": {
+   "name_en": "Slovak Republic",
+   "name_zh": "斯洛伐克共和国",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "SVN": {
+   "name_en": "Slovenia",
+   "name_zh": "斯洛文尼亚",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "SWE": {
+   "name_en": "Sweden",
+   "name_zh": "瑞典",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "SWZ": {
+   "name_en": "Eswatini",
+   "name_zh": "斯威士兰",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SXM": {
+   "name_en": "Sint Maarten (Dutch part)",
+   "name_zh": "圣马丁(荷属)",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "SYC": {
+   "name_en": "Seychelles",
+   "name_zh": "塞舌尔",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "SYR": {
+   "name_en": "Syrian Arab Republic",
+   "name_zh": "阿拉伯叙利亚共和国",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "TCA": {
+   "name_en": "Turks and Caicos Islands",
+   "name_zh": "特克斯科斯群岛",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "TCD": {
+   "name_en": "Chad",
+   "name_zh": "乍得",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "TGO": {
+   "name_en": "Togo",
+   "name_zh": "多哥",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "THA": {
+   "name_en": "Thailand",
+   "name_zh": "泰国",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "TJK": {
+   "name_en": "Tajikistan",
+   "name_zh": "塔吉克斯坦",
+   "wb_region": "Europe & Central Asia",
+   "region": "OAP"
+  },
+  "TKM": {
+   "name_en": "Turkmenistan",
+   "name_zh": "土库曼斯坦",
+   "wb_region": "Europe & Central Asia",
+   "region": "OAP"
+  },
+  "TLS": {
+   "name_en": "Timor-Leste",
+   "name_zh": "东帝汶",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "TON": {
+   "name_en": "Tonga",
+   "name_zh": "汤加",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "TTO": {
+   "name_en": "Trinidad and Tobago",
+   "name_zh": "特立尼达和多巴哥",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "TUN": {
+   "name_en": "Tunisia",
+   "name_zh": "突尼斯",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "TUR": {
+   "name_en": "Turkiye",
+   "name_zh": "土耳其",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "TUV": {
+   "name_en": "Tuvalu",
+   "name_zh": "图瓦卢",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "TZA": {
+   "name_en": "Tanzania",
+   "name_zh": "坦桑尼亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "UGA": {
+   "name_en": "Uganda",
+   "name_zh": "乌干达",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "UKR": {
+   "name_en": "Ukraine",
+   "name_zh": "乌克兰",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "URY": {
+   "name_en": "Uruguay",
+   "name_zh": "乌拉圭",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "USA": {
+   "name_en": "United States",
+   "name_zh": "美国",
+   "wb_region": "North America",
+   "region": "NAM"
+  },
+  "UZB": {
+   "name_en": "Uzbekistan",
+   "name_zh": "乌兹别克斯坦",
+   "wb_region": "Europe & Central Asia",
+   "region": "OAP"
+  },
+  "VCT": {
+   "name_en": "St. Vincent and the Grenadines",
+   "name_zh": "圣文森特和格林纳丁斯",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "VEN": {
+   "name_en": "Venezuela, RB",
+   "name_zh": "委内瑞拉玻利瓦尔共和国",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "VGB": {
+   "name_en": "British Virgin Islands",
+   "name_zh": "英屬維爾京群島",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "VIR": {
+   "name_en": "Virgin Islands (U.S.)",
+   "name_zh": "美属维京群岛",
+   "wb_region": "Latin America & Caribbean",
+   "region": "LAT"
+  },
+  "VNM": {
+   "name_en": "Viet Nam",
+   "name_zh": "越南",
+   "wb_region": "East Asia & Pacific",
+   "region": "SEA"
+  },
+  "VUT": {
+   "name_en": "Vanuatu",
+   "name_zh": "瓦努阿图",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "WSM": {
+   "name_en": "Samoa",
+   "name_zh": "萨摩亚",
+   "wb_region": "East Asia & Pacific",
+   "region": "OAP"
+  },
+  "XKX": {
+   "name_en": "Kosovo",
+   "name_zh": "科索沃",
+   "wb_region": "Europe & Central Asia",
+   "region": "EUR"
+  },
+  "YEM": {
+   "name_en": "Yemen, Rep.",
+   "name_zh": "也门共和国",
+   "wb_region": "Middle East, North Africa, Afghanistan & Pakistan",
+   "region": "MEA"
+  },
+  "ZAF": {
+   "name_en": "South Africa",
+   "name_zh": "南非",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "ZMB": {
+   "name_en": "Zambia",
+   "name_zh": "赞比亚",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "ZWE": {
+   "name_en": "Zimbabwe",
+   "name_zh": "津巴布韦",
+   "wb_region": "Sub-Saharan Africa",
+   "region": "MEA"
+  },
+  "TWN": {
+   "name_en": "Taiwan, China",
+   "name_zh": "中国台湾",
+   "wb_region": "(not in World Bank WDI; IMF fallback)",
+   "region": "OAP"
+  }
+ }
+}
