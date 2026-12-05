@@ -1,4 +1,4 @@
 interface:
-  display_name: "Market Sizing Model"
-  short_description: "Research, reconcile, and model an auditable market"
-  default_prompt: "Use $size-market to research my business market and deliver a formula-linked Excel model with explicit sources and assumptions."
+  display_name: "Market Sizing for Venture Research"
+  short_description: "Bottom-up and top-down market sizing with a formula Excel and an offline interactive app"
+  default_prompt: "Use $size-market to size this market by region, category and segment, users and revenue, with three-year history and scenarios; deliver the formula Excel and the interactive app."

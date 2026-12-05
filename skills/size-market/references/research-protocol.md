@@ -1,88 +1,55 @@
-# Research protocol
+# 研究规范：找玩家、找证据
 
-## 1. Define the denominator
+找玩家、筛选、写来源行前读。
 
-Before searching, write the market equation in words. Specify:
+## 1. 四轮检索
 
-- Product or job being purchased.
-- Buyer and end user.
-- Revenue concept: vendor revenue, customer spend, GMV, take-rate revenue, or total value-chain revenue.
-- Geography and base year.
-- Active-period definition for users.
-- Included and excluded categories.
+1. 定向：品类术语、细分、公开龙头、监管与行业协会、可用研究机构。搜索摘要只用来发现线索。
+2. 一手证据：官方统计、年报（10-K/20-F）、招股书（S-1/F-1 或本地招股书）、投资者材料、业绩会。在文件里搜 market、TAM、users、customers、pricing、segment。美国上市公司先跑 `scripts/fetch_sec.py`。
+3. 补缺口：私营公司收入估计、应用收入与下载监测、网页流量、设备与使用数据。记录覆盖范围和方法局限。
+4. 反证：主动找更低的估计、更窄的定义、价格下降、替代品、监管或技术约束。只有支持性证据的模型不完整。
 
-Maintain separate denominators when the business spans multiple market modules. Do not add GMV to revenue or upstream revenue to downstream pass-through spend.
+## 2. 玩家全集与筛选漏斗
 
-## 2. Search in waves
+- 先列候选全集：直接品类产品、捆绑该功能的平台、开源或免费替代、上下游可能整合进来的玩家、被测公司本身。
+- 每个候选给一个结论：纳入（`inclusion_reason`）或排除（`screened_out.reason`，例如不在边界内、已停运、收入不可区分且极小）。
+- 用户原话或材料里点名的玩家必须出现在纳入或排除里。
+- 新进入者按 `entry_year` 记录，进入前自动计 0。
 
-### Wave A: orientation
+## 3. 来源等级
 
-Identify category vocabulary, segments, public leaders, regulators, trade bodies, and candidate research firms. Treat search snippets as discovery only.
+1. 政府、监管、官方统计、审计过的财报、招股书。
+2. 公司投资者关系、业绩稿、官方平台披露。
+3. 行业协会和公开方法的研究。
+4. 公认的监测机构（应用、流量面板）。
+5. 引用具名来源的可信媒体。
+6. 聚合站、博客、匿名估计：只当线索或低可信度边界。
 
-### Wave B: primary evidence
+公司自己报的 TAM 通常边界很宽，要三角验证。财报对公司自身收入是一手，对行业规模不一定权威。
 
-Search official statistics and company materials. For public companies inspect annual reports, 10-K/20-F, S-1/F-1 or local prospectuses, investor presentations, earnings materials, and disclosed KPIs. Search filings for `market`, `TAM`, `industry`, `users`, `customers`, `volume`, `pricing`, `revenue`, and segment definitions.
+## 4. 来源行怎么写
 
-### Wave C: gap filling
+- 一行一个原子指标、一个数字。一份文件里的多个数字拆成多行。
+- 打开原文再记，`url` 写原文地址，不写搜索结果页。`notes` 写页码、表格或章节。
+- `period` 写数据期间，`retrieved_at` 写获取日期，两者分开。
+- 可信度：High = 直接、及时、口径一致的一手证据；Medium = 可靠监测或透明推导；Low = 覆盖不全、过时、口径不符或依赖假设。
+- 推算和判断不进 sources，进 assumptions。
 
-Use reputable third-party datasets for app revenue/downloads, web traffic, device/usage, private-company estimates, and industry shares. Record coverage and methodology limitations.
+## 5. 证据门槛（`validate_model.py` 会检查）
 
-### Wave D: contradiction search
+| 模式 | 证据行 | 一手来源 | 财报/招股书 |
+|---|---|---|---|
+| established | 20 | 5 | 3 |
+| emerging | 15 | 3 | 1 |
+| frontier | 12 | 2 | 0 |
 
-Actively search for a different estimate, a narrower definition, a declining price, a substitute, or a regulatory/technical constraint. A model with only confirming evidence is incomplete.
+`depth: quick` 时减半。市场太窄达不到时，在 `narrative.limitations` 说明原因。门槛是广度目标，不是凑数许可。
 
-## 3. Source hierarchy
+## 6. 完成前自检
 
-Use this order unless a lower-tier source measures the specific metric better:
-
-1. Government, regulator, official census/statistics, audited filing, prospectus.
-2. Company investor relations, earnings releases, official platform disclosures.
-3. Trade associations and methodology-disclosed research.
-4. Recognized measurement providers such as app/traffic panels.
-5. Credible media quoting a named source.
-6. Aggregators, blogs, and anonymous estimates only as leads or low-confidence bounds.
-
-Triangulate company-provided TAM claims; they may use broad boundaries. A filing is primary for the company's own revenue, but not automatically authoritative for industry size.
-
-## 4. Freshness and time normalization
-
-- Target current-year or latest-twelve-month data.
-- Record the source period and retrieval date separately.
-- Annualize interim values only when seasonality is understood; state the formula.
-- Bridge an older industry datum with an explicit driver such as population, installed base, transactions, or category revenue growth.
-- Use the exchange rate appropriate to the measurement: average-period for revenue flows, period-end for point-in-time stock. Record FX source and date.
-- Do not silently combine fiscal years and calendar years.
-
-## 5. Evidence ledger fields
-
-Each source row should contain exactly one atomic metric and one typed value. Split multiple facts from one document into separate source IDs or suffixed IDs. Each source fact should have:
-
-`source_id`, `metric`, `value`, `unit`, `period`, `geography`, `source_type`, `publisher`, `document_title`, `url`, `retrieved_at`, `primary_or_secondary`, `confidence`, `used_in`, and `notes`.
-
-Do not store analysis assumptions or model calculations in the evidence ledger. Put assumptions in visible blue model cells with an assumption ID, unit, rationale, and owner sheet. Keep formula-derived calculations in calculation sheets. For user-provided facts, allow an explicit `user-provided` URL marker and make clear that the value was not independently verified.
-
-Confidence guidance:
-
-- High: direct, current, definition-matched primary evidence.
-- Medium: reputable measurement or a transparent derivation with limited assumptions.
-- Low: partial coverage, old data, weak definition match, or assumption-heavy inference.
-
-## 6. Research completeness tests
-
-Do not stop until all are true or explicitly marked unavailable:
-
-- Target at least 12 substantive evidence rows, including at least three primary-source rows, two relevant public-company filings/prospectuses when public comparables exist, one macro/demand anchor, and one contradictory or constraining source. Treat these as breadth targets, not permission to add weak sources; document exceptions for narrow markets.
-
-- Geography and base year are clear.
-- At least one demand-side denominator exists.
-- At least one supply/revenue-side estimate exists.
-- Public-company revenue and leader-share evidence have been investigated.
-- Private/mobile/web/desktop/offline gaps have been considered where relevant.
-- Price, paid conversion, frequency, or take rate is sourced or visibly assumed.
-- At least one contrary or constraining signal is documented.
-- Every material workbook input has a source ID or assumption label.
-- Each headline output can be traced through formulas to atomic source rows and labeled assumptions.
-
-## 7. Citation discipline
-
-Use full URLs in the source register. Cite the document page, table, section, or filing item in notes when possible. Paraphrase source claims; do not paste long copyrighted passages. Never cite a search-results page when the underlying source is accessible.
+- 地区与基准年清楚；至少一个需求侧分母、一个供给侧收入估计。
+- 查过上市公司收入和龙头份额证据。
+- 考虑了私营、移动、网页、桌面、线下渠道的缺口。
+- 价格、付费转化、频次或抽佣率有来源或显式假设。
+- 至少一条反证或约束证据。
+- 每个标题数字都能经公式追到来源行和假设。
